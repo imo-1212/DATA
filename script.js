@@ -1,6 +1,13 @@
 /* global songsData, YT */
 
 const songs = typeof songsData !== "undefined" && Array.isArray(songsData) ? [...songsData] : [];
+// collaboからライバー名の検索判定用一覧を作成
+const collaboNameKeys = new Set(
+  songs
+    .flatMap(song => asArray(song.collabo))
+    .map(name => normalize(name))
+    .filter(Boolean));
+// 
 const PAGE_SIZE = 60;
 const FAVORITES_KEY = "yumeoi-song-favorites-v1";
 
@@ -507,11 +514,52 @@ function renderCards() {
 }
 
 function matchesFilters(song) {
-  if (state.mode === "quick" && !isQuickPlayable(song)) return false;
-  if (state.favoritesOnly && !favorites.has(song.id)) return false;
-  if (state.selectedTypes.size && !hasAll(asArray(song.type), state.selectedTypes)) return false;
-  if (state.selectedSings.size && !hasAll(asArray(song.sing), state.selectedSings)) return false;
-  if (!state.query) return true;
+  if (
+    state.mode === "quick" &&
+    !isQuickPlayable(song)
+  ) {
+    return false;
+  }
+
+  if (
+    state.favoritesOnly &&
+    !favorites.has(song.id)
+  ) {
+    return false;
+  }
+
+  if (
+    state.selectedTypes.size &&
+    !hasAll(
+      asArray(song.type),
+      state.selectedTypes
+    )
+  ) {
+    return false;
+  }
+
+  if (
+    state.selectedSings.size &&
+    !hasAll(
+      asArray(song.sing),
+      state.selectedSings
+    )
+  ) {
+    return false;
+  }
+
+  const query = normalize(state.query);
+
+  if (!query) return true;
+
+  // 登録済みライバー名との完全一致検索は、
+  // この曲のcollaboだけで判定する
+  if (collaboNameKeys.has(query)) {
+    return asArray(song.collabo).some(
+      name => normalize(name) === query
+    );
+  }
+  // 
   const searchable = [
     song.title, song.titleYomi, song.artist, song.artistYomi, song.sourceTitle,
     song.memo, song.recordStatus, ...asArray(song.type), ...asArray(song.sing),
