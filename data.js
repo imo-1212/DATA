@@ -34569,7 +34569,9 @@ const songsData = [
     "sourceTitle": "【 歌枠 】平成ソング縛り！あの頃に還ろう。【にじさんじ/える/綺沙良/塚原大地/夢追翔】【supported by DAM】",
     "kasi": "",
     "link": "",
-    "keyword": [],
+    "keyword": [
+      "ほーじろ家"
+    ],
     "memo": "",
     "recordStatus": "公開中",
     "sources": [
