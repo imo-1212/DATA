@@ -17626,7 +17626,8 @@ const songsData = [
     "kasi": "",
     "link": "",
     "keyword": [
-      "バーチャルエアバンド"
+      "バーチャルエアバンド",
+      "3Dお披露目"
     ],
     "memo": "メンバーシップにて定点カメラ映像公開",
     "recordStatus": "公開中",
@@ -17665,7 +17666,8 @@ const songsData = [
     "kasi": "",
     "link": "",
     "keyword": [
-      "バーチャルエアバンド"
+      "バーチャルエアバンド",
+      "3Dお披露目"
     ],
     "memo": "メンバーシップにて定点カメラ映像公開",
     "recordStatus": "公開中",
@@ -17702,7 +17704,9 @@ const songsData = [
     "sourceTitle": "【#夢追翔3D】バーチャルシンガーソングライター、夢追翔です。【にじさんじ/夢追翔】",
     "kasi": "",
     "link": "",
-    "keyword": [],
+    "keyword": [
+      "3Dお披露目"
+    ],
     "memo": "",
     "recordStatus": "公開中",
     "sources": [
@@ -17738,7 +17742,9 @@ const songsData = [
     "sourceTitle": "【#夢追翔3D】バーチャルシンガーソングライター、夢追翔です。【にじさんじ/夢追翔】",
     "kasi": "",
     "link": "",
-    "keyword": [],
+    "keyword": [
+      "3Dお披露目"
+    ],
     "memo": "",
     "recordStatus": "公開中",
     "sources": [
@@ -17774,7 +17780,9 @@ const songsData = [
     "sourceTitle": "【#夢追翔3D】バーチャルシンガーソングライター、夢追翔です。【にじさんじ/夢追翔】",
     "kasi": "",
     "link": "",
-    "keyword": [],
+    "keyword": [
+      "3Dお披露目"
+    ],
     "memo": "",
     "recordStatus": "公開中",
     "sources": [
@@ -17810,7 +17818,9 @@ const songsData = [
     "sourceTitle": "【#夢追翔3D】バーチャルシンガーソングライター、夢追翔です。【にじさんじ/夢追翔】",
     "kasi": "",
     "link": "",
-    "keyword": [],
+    "keyword": [
+      "3Dお披露目"
+    ],
     "memo": "",
     "recordStatus": "公開中",
     "sources": [
@@ -17846,7 +17856,9 @@ const songsData = [
     "sourceTitle": "【#夢追翔3D】バーチャルシンガーソングライター、夢追翔です。【にじさんじ/夢追翔】",
     "kasi": "",
     "link": "",
-    "keyword": [],
+    "keyword": [
+      "3Dお披露目"
+    ],
     "memo": "",
     "recordStatus": "公開中",
     "sources": [
@@ -22019,7 +22031,7 @@ const songsData = [
     "link": "https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL2dyb3VwL2IxMDM3NTU=",
     "keyword": [],
     "memo": "",
-    "recordStatus": "有料",
+    "recordStatus": "現在視聴不可",
     "sources": [
       {
         "platform": "none",
@@ -22061,7 +22073,7 @@ const songsData = [
       "ほーじろ家"
     ],
     "memo": "",
-    "recordStatus": "有料",
+    "recordStatus": "現在視聴不可",
     "sources": [
       {
         "platform": "none",
@@ -22098,7 +22110,7 @@ const songsData = [
     "link": "https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL2dyb3VwL2IxMDM3NTU=",
     "keyword": [],
     "memo": "",
-    "recordStatus": "有料",
+    "recordStatus": "現在視聴不可",
     "sources": [
       {
         "platform": "none",
@@ -22135,7 +22147,7 @@ const songsData = [
     "link": "https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL2dyb3VwL2IxMDM3NTU=",
     "keyword": [],
     "memo": "",
-    "recordStatus": "有料",
+    "recordStatus": "現在視聴不可",
     "sources": [
       {
         "platform": "none",
@@ -22176,7 +22188,7 @@ const songsData = [
     "link": "https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL2dyb3VwL2IxMDM3NTU=",
     "keyword": [],
     "memo": "",
-    "recordStatus": "有料",
+    "recordStatus": "現在視聴不可",
     "sources": [
       {
         "platform": "none",
@@ -22221,7 +22233,7 @@ const songsData = [
     "link": "https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL2dyb3VwL2IxMDM3NTU=",
     "keyword": [],
     "memo": "",
-    "recordStatus": "有料",
+    "recordStatus": "現在視聴不可",
     "sources": [
       {
         "platform": "none",
@@ -24784,7 +24796,8 @@ const songsData = [
       "3人以上",
       "コラボ",
       "3D",
-      "夢星家"
+      "夢星家",
+      "ラップ"
     ],
     "collabo": [
       "星川サラ",
@@ -33797,7 +33810,7 @@ const songsData = [
     "link": "",
     "keyword": [],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -33834,7 +33847,7 @@ const songsData = [
     "link": "",
     "keyword": [],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -33870,7 +33883,7 @@ const songsData = [
       "原キー"
     ],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -33907,7 +33920,7 @@ const songsData = [
     "link": "",
     "keyword": [],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -33945,7 +33958,7 @@ const songsData = [
     "link": "",
     "keyword": [],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -33982,7 +33995,7 @@ const songsData = [
     "link": "",
     "keyword": [],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -34021,7 +34034,7 @@ const songsData = [
     "link": "",
     "keyword": [],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -34060,7 +34073,7 @@ const songsData = [
       "ほーじろ家"
     ],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -34094,7 +34107,7 @@ const songsData = [
     "link": "",
     "keyword": [],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -34133,7 +34146,7 @@ const songsData = [
     "link": "",
     "keyword": [],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -34172,7 +34185,7 @@ const songsData = [
     "link": "",
     "keyword": [],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -34215,7 +34228,7 @@ const songsData = [
       "周年"
     ],
     "memo": "[告知配信](https://www.youtube.com/watch?v=ZAvRYJV7sXY)",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -34257,7 +34270,7 @@ const songsData = [
       "周年"
     ],
     "memo": "[告知配信](https://www.youtube.com/watch?v=ZAvRYJV7sXY)",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -34293,7 +34306,7 @@ const songsData = [
       "周年"
     ],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -34334,12 +34347,449 @@ const songsData = [
     "link": "",
     "keyword": [],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
         "url": "https://www.youtube.com/watch?v=kZlHh0uCdtg",
         "startSeconds": null,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": true,
+        "availability": "available",
+        "priority": null
+      }
+    ]
+  },
+  {
+    "id": "perf-000915",
+    "date": "2026/11/25",
+    "title": "気分上々↑↑",
+    "titleYomi": "きぶんじょうじょう↑↑",
+    "artist": "mihimaru GT",
+    "artistYomi": "mihimaru GT",
+    "type": [
+      "歌ってみた",
+      "歌枠"
+    ],
+    "sing": [
+      "3人以上",
+      "コラボ",
+      "ラップ"
+    ],
+    "collabo": [
+      "える",
+      "綺沙良",
+      "塚原大地"
+    ],
+    "sourceTitle": "【 歌枠 】平成ソング縛り！あの頃に還ろう。【にじさんじ/える/綺沙良/塚原大地/夢追翔】【supported by DAM】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "公開中",
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=_XrVc8l10o0&t=135s",
+        "startSeconds": 135,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": true,
+        "availability": "available",
+        "priority": null
+      }
+    ]
+  },
+  {
+    "id": "perf-000916",
+    "date": "2026/11/25",
+    "title": "スノースマイル",
+    "titleYomi": "スノースマイル",
+    "artist": "BUMP OF CHICKEN",
+    "artistYomi": "BUMP OF CHICKEN",
+    "type": [
+      "歌ってみた",
+      "歌枠"
+    ],
+    "sing": [
+      "1人"
+    ],
+    "collabo": [],
+    "sourceTitle": "【 歌枠 】平成ソング縛り！あの頃に還ろう。【にじさんじ/える/綺沙良/塚原大地/夢追翔】【supported by DAM】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "公開中",
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=_XrVc8l10o0&t=1115s",
+        "startSeconds": 1115,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": true,
+        "availability": "available",
+        "priority": null
+      }
+    ]
+  },
+  {
+    "id": "perf-000917",
+    "date": "2026/11/25",
+    "title": "サウダージ",
+    "titleYomi": "サウダージ",
+    "artist": "ポルノグラフィティ",
+    "artistYomi": "ポルノグラフィティ",
+    "type": [
+      "歌ってみた",
+      "歌枠"
+    ],
+    "sing": [
+      "2人",
+      "コラボ"
+    ],
+    "collabo": [
+      "塚原大地"
+    ],
+    "sourceTitle": "【 歌枠 】平成ソング縛り！あの頃に還ろう。【にじさんじ/える/綺沙良/塚原大地/夢追翔】【supported by DAM】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "公開中",
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=_XrVc8l10o0&t=2432s",
+        "startSeconds": 2432,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": true,
+        "availability": "available",
+        "priority": null
+      }
+    ]
+  },
+  {
+    "id": "perf-000918",
+    "date": "2026/11/25",
+    "title": "GLAMOROUS SKY",
+    "titleYomi": "GLAMOROUS SKY",
+    "artist": "HYDE",
+    "artistYomi": "HYDE",
+    "type": [
+      "歌ってみた",
+      "歌枠"
+    ],
+    "sing": [
+      "2人",
+      "コラボ"
+    ],
+    "collabo": [
+      "綺沙良"
+    ],
+    "sourceTitle": "【 歌枠 】平成ソング縛り！あの頃に還ろう。【にじさんじ/える/綺沙良/塚原大地/夢追翔】【supported by DAM】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "公開中",
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=_XrVc8l10o0&t=2768s",
+        "startSeconds": 2768,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": true,
+        "availability": "available",
+        "priority": null
+      }
+    ]
+  },
+  {
+    "id": "perf-000919",
+    "date": "2026/11/25",
+    "title": "愛唄",
+    "titleYomi": "あいうた",
+    "artist": "GReeeeN",
+    "artistYomi": "GReeeeN",
+    "type": [
+      "歌ってみた",
+      "歌枠"
+    ],
+    "sing": [
+      "3人以上",
+      "コラボ"
+    ],
+    "collabo": [
+      "える",
+      "綺沙良",
+      "塚原大地"
+    ],
+    "sourceTitle": "【 歌枠 】平成ソング縛り！あの頃に還ろう。【にじさんじ/える/綺沙良/塚原大地/夢追翔】【supported by DAM】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "公開中",
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=_XrVc8l10o0&t=3530s",
+        "startSeconds": 3530,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": true,
+        "availability": "available",
+        "priority": null
+      }
+    ]
+  },
+  {
+    "id": "perf-000920",
+    "date": "2026/11/25",
+    "title": "夜空。feat. ハジ→",
+    "titleYomi": "よぞら。feat. ハジ→",
+    "artist": "miwa",
+    "artistYomi": "miwa",
+    "type": [
+      "歌ってみた",
+      "歌枠"
+    ],
+    "sing": [
+      "2人",
+      "コラボ"
+    ],
+    "collabo": [
+      "える"
+    ],
+    "sourceTitle": "【 歌枠 】平成ソング縛り！あの頃に還ろう。【にじさんじ/える/綺沙良/塚原大地/夢追翔】【supported by DAM】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "公開中",
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=_XrVc8l10o0&t=4811s",
+        "startSeconds": 4811,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": true,
+        "availability": "available",
+        "priority": null
+      }
+    ]
+  },
+  {
+    "id": "perf-000921",
+    "date": "2026/11/25",
+    "title": "粉雪",
+    "titleYomi": "こなゆき",
+    "artist": "レミオロメン",
+    "artistYomi": "レミオロメン",
+    "type": [
+      "歌ってみた",
+      "歌枠"
+    ],
+    "sing": [
+      "1人"
+    ],
+    "collabo": [],
+    "sourceTitle": "【 歌枠 】平成ソング縛り！あの頃に還ろう。【にじさんじ/える/綺沙良/塚原大地/夢追翔】【supported by DAM】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "公開中",
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=_XrVc8l10o0&t=5201s",
+        "startSeconds": 5201,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": true,
+        "availability": "available",
+        "priority": null
+      }
+    ]
+  },
+  {
+    "id": "perf-000922",
+    "date": "2026/11/25",
+    "title": "恋",
+    "titleYomi": "こい",
+    "artist": "星野源",
+    "artistYomi": "ほしのげん",
+    "type": [
+      "歌ってみた",
+      "歌枠"
+    ],
+    "sing": [
+      "3人以上",
+      "コラボ"
+    ],
+    "collabo": [
+      "える",
+      "綺沙良",
+      "塚原大地"
+    ],
+    "sourceTitle": "【 歌枠 】平成ソング縛り！あの頃に還ろう。【にじさんじ/える/綺沙良/塚原大地/夢追翔】【supported by DAM】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "公開中",
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=_XrVc8l10o0&t=6711s",
+        "startSeconds": 6711,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": true,
+        "availability": "available",
+        "priority": null
+      }
+    ]
+  },
+  {
+    "id": "perf-000923",
+    "date": "2020/04/19",
+    "title": "フラワー",
+    "titleYomi": "フラワー",
+    "artist": "KinKi Kids",
+    "artistYomi": "KinKi Kids",
+    "type": [
+      "歌ってみた",
+      "配信"
+    ],
+    "sing": [
+      "1人",
+      "生活音・雑談枠"
+    ],
+    "collabo": [],
+    "sourceTitle": "【リングフィットアドベンチャー】#12 信じられるのは己のみ【にじさんじ/夢追翔】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "",
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=vz_qRQBR4rY&t=1458s",
+        "startSeconds": 1458,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": true,
+        "availability": "available",
+        "priority": null
+      }
+    ]
+  },
+  {
+    "id": "perf-000924",
+    "date": "2020/04/19",
+    "title": "君はロックを聴かない",
+    "titleYomi": "きみはロックをきかない",
+    "artist": "あいみょん",
+    "artistYomi": "あいみょん",
+    "type": [
+      "歌ってみた",
+      "配信"
+    ],
+    "sing": [
+      "1人",
+      "生活音・雑談枠"
+    ],
+    "collabo": [],
+    "sourceTitle": "【リングフィットアドベンチャー】#12 信じられるのは己のみ【にじさんじ/夢追翔】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "",
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=vz_qRQBR4rY&t=1735s",
+        "startSeconds": 1735,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": true,
+        "availability": "available",
+        "priority": null
+      }
+    ]
+  },
+  {
+    "id": "perf-000925",
+    "date": "2020/04/19",
+    "title": "粉雪",
+    "titleYomi": "こなゆき",
+    "artist": "レミオロメン",
+    "artistYomi": "レミオロメン",
+    "type": [
+      "歌ってみた",
+      "配信"
+    ],
+    "sing": [
+      "1人",
+      "生活音・雑談枠"
+    ],
+    "collabo": [],
+    "sourceTitle": "【リングフィットアドベンチャー】#12 信じられるのは己のみ【にじさんじ/夢追翔】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "",
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=vz_qRQBR4rY&t=2422s",
+        "startSeconds": 2422,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": true,
+        "availability": "available",
+        "priority": null
+      }
+    ]
+  },
+  {
+    "id": "perf-000926",
+    "date": "2020/04/19",
+    "title": "怪物さん",
+    "titleYomi": "かいぶつさん",
+    "artist": "平井堅feat.あいみょん",
+    "artistYomi": "ひらいけんfeat.あいみょん",
+    "type": [
+      "歌ってみた",
+      "配信"
+    ],
+    "sing": [
+      "1人",
+      "生活音・雑談枠"
+    ],
+    "collabo": [],
+    "sourceTitle": "【リングフィットアドベンチャー】#12 信じられるのは己のみ【にじさんじ/夢追翔】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "",
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=vz_qRQBR4rY&t=4130s",
+        "startSeconds": 4130,
         "endSeconds": null,
         "quickPlay": true,
         "embed": true,
