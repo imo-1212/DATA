@@ -34681,7 +34681,7 @@ const songsData = [
     "link": "",
     "keyword": [],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -34716,7 +34716,7 @@ const songsData = [
     "link": "",
     "keyword": [],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -34751,7 +34751,7 @@ const songsData = [
     "link": "",
     "keyword": [],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
@@ -34786,12 +34786,47 @@ const songsData = [
     "link": "",
     "keyword": [],
     "memo": "",
-    "recordStatus": "",
+    "recordStatus": "公開中",
     "sources": [
       {
         "platform": "youtube",
         "url": "https://www.youtube.com/watch?v=vz_qRQBR4rY&t=4130s",
         "startSeconds": 4130,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": true,
+        "availability": "available",
+        "priority": null
+      }
+    ]
+  },
+    {
+    "id": "perf-000927",
+    "date": "2026/12/11",
+    "title": "呼び声",
+    "titleYomi": "よびごえ",
+    "artist": "Vaundy",
+    "artistYomi": "Vaundy",
+    "type": [
+      "歌ってみた",
+      "配信"
+    ],
+    "sing": [
+      "コラボ",
+      "コーラス"
+    ],
+    "collabo":"五木左京",
+    "sourceTitle": "【 #五木左京3D 】はじめまして3D！本日はよろしくお願い申し上げます！【にじさんじ / 五木左京】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "公開中",
+    "sources": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=JEbBbsqis8E&t=3628s",
+        "startSeconds": 3628,
         "endSeconds": null,
         "quickPlay": true,
         "embed": true,
