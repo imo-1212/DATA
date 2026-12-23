@@ -22028,7 +22028,7 @@ const songsData = [
     ],
     "sourceTitle": "NIJIROCK NEXT BEAT",
     "kasi": "",
-    "link": "https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL2dyb3VwL2IxMDM3NTU=",
+    "link": "",
     "keyword": [],
     "memo": "",
     "recordStatus": "現在視聴不可",
@@ -22068,7 +22068,7 @@ const songsData = [
     ],
     "sourceTitle": "NIJIROCK NEXT BEAT",
     "kasi": "",
-    "link": "https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL2dyb3VwL2IxMDM3NTU=",
+    "link": "",
     "keyword": [
       "ほーじろ家"
     ],
@@ -22107,7 +22107,7 @@ const songsData = [
     "collabo": [],
     "sourceTitle": "NIJIROCK NEXT BEAT",
     "kasi": "",
-    "link": "https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL2dyb3VwL2IxMDM3NTU=",
+    "link": "",
     "keyword": [],
     "memo": "",
     "recordStatus": "現在視聴不可",
@@ -22144,7 +22144,7 @@ const songsData = [
     "collabo": [],
     "sourceTitle": "NIJIROCK NEXT BEAT",
     "kasi": "",
-    "link": "https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL2dyb3VwL2IxMDM3NTU=",
+    "link": "",
     "keyword": [],
     "memo": "",
     "recordStatus": "現在視聴不可",
@@ -22185,7 +22185,7 @@ const songsData = [
     ],
     "sourceTitle": "NIJIROCK NEXT BEAT",
     "kasi": "",
-    "link": "https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL2dyb3VwL2IxMDM3NTU=",
+    "link": "",
     "keyword": [],
     "memo": "",
     "recordStatus": "現在視聴不可",
@@ -22230,7 +22230,7 @@ const songsData = [
     ],
     "sourceTitle": "NIJIROCK NEXT BEAT",
     "kasi": "",
-    "link": "https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL2dyb3VwL2IxMDM3NTU=",
+    "link": "",
     "keyword": [],
     "memo": "",
     "recordStatus": "現在視聴不可",
@@ -22782,7 +22782,7 @@ const songsData = [
       "配信"
     ],
     "sing": [
-      "3人以上",
+      "2人",
       "コラボ",
       "3D"
     ],
