@@ -34834,5 +34834,293 @@ const songsData = [
         "priority": null
       }
     ]
+  },
+    {
+    "id": "perf-000928",
+    "date": "2026/12/24",
+    "title": "おたよりクリスマスソング①(デスクリスマスver)",
+    "titleYomi": "おたよりクリスマスソング①(デスクリスマスver)",
+    "artist": "夢追翔/弦月藤士郎/榊ネス/山田龍一郎",
+    "artistYomi": "ゆめおいかける/げんづきとうじろう/さかきねす/やまだりゅういちろう",
+    "type": [
+      "配信",
+      "オリジナル",
+      "niconico"
+    ],
+    "sing": [
+      "3人以上",
+      "コラボ",
+      "生演奏",
+      "音楽で遊ぶ企画"
+    ],
+    "collabo": [
+      "弦月藤士郎",
+      "榊ネス",
+      "山田龍一郎"
+    ],
+    "sourceTitle": "にじさんじの「おかしなじかん」#4【出演：夢追翔/弦月藤士郎/榊ネス/山田龍一郎】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "有料",
+    "sources": [
+      {
+        "platform": "niconico",
+        "url": "https://live.nicovideo.jp/watch/lv351925463",
+        "startSeconds": null,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": false,
+        "availability": "paid",
+        "priority": null
+      }
+    ]
+  },
+    {
+    "id": "perf-000929",
+    "date": "2026/12/24",
+    "title": "おたよりクリスマスソング②(しっとりver)",
+    "titleYomi": "おたよりクリスマスソング②(しっとりver)",
+    "artist": "夢追翔/弦月藤士郎/榊ネス/山田龍一郎",
+    "artistYomi": "ゆめおいかける/げんづきとうじろう/さかきねす/やまだりゅういちろう",
+    "type": [
+      "配信",
+      "オリジナル",
+      "niconico"
+    ],
+    "sing": [
+      "3人以上",
+      "コラボ",
+      "生演奏",
+      "音楽で遊ぶ企画"
+    ],
+    "collabo": [
+      "弦月藤士郎",
+      "榊ネス",
+      "山田龍一郎"
+    ],
+    "sourceTitle": "にじさんじの「おかしなじかん」#4【出演：夢追翔/弦月藤士郎/榊ネス/山田龍一郎】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "有料",
+    "sources": [
+      {
+        "platform": "niconico",
+        "url": "https://live.nicovideo.jp/watch/lv351925463",
+        "startSeconds": null,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": false,
+        "availability": "paid",
+        "priority": null
+      }
+    ]
+  },
+    {
+    "id": "perf-000930",
+    "date": "2026/12/24",
+    "title": "おたよりクリスマスソング③(トロピカルver)",
+    "titleYomi": "おたよりクリスマスソング③(トロピカルver)",
+    "artist": "夢追翔/弦月藤士郎/榊ネス/山田龍一郎",
+    "artistYomi": "ゆめおいかける/げんづきとうじろう/さかきねす/やまだりゅういちろう",
+    "type": [
+      "配信",
+      "オリジナル",
+      "niconico"
+    ],
+    "sing": [
+      "3人以上",
+      "コラボ",
+      "生演奏",
+      "音楽で遊ぶ企画"
+    ],
+    "collabo": [
+      "弦月藤士郎",
+      "榊ネス",
+      "山田龍一郎"
+    ],
+    "sourceTitle": "にじさんじの「おかしなじかん」#4【出演：夢追翔/弦月藤士郎/榊ネス/山田龍一郎】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "有料",
+    "sources": [
+      {
+        "platform": "niconico",
+        "url": "https://live.nicovideo.jp/watch/lv351925463",
+        "startSeconds": null,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": false,
+        "availability": "paid",
+        "priority": null
+      }
+    ]
+  },
+    {
+    "id": "perf-000931",
+    "date": "2026/12/24",
+    "title": "おたよりクリスマスソング④(ハッピーエンドver)",
+    "titleYomi": "おたよりクリスマスソング④(ハッピーエンドver)",
+    "artist": "夢追翔/弦月藤士郎/榊ネス/山田龍一郎",
+    "artistYomi": "ゆめおいかける/げんづきとうじろう/さかきねす/やまだりゅういちろう",
+    "type": [
+      "配信",
+      "オリジナル",
+      "niconico"
+    ],
+    "sing": [
+      "3人以上",
+      "コラボ",
+      "生演奏",
+      "音楽で遊ぶ企画"
+    ],
+    "collabo": [
+      "弦月藤士郎",
+      "榊ネス",
+      "山田龍一郎"
+    ],
+    "sourceTitle": "にじさんじの「おかしなじかん」#4【出演：夢追翔/弦月藤士郎/榊ネス/山田龍一郎】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "有料",
+    "sources": [
+      {
+        "platform": "niconico",
+        "url": "https://live.nicovideo.jp/watch/lv351925463",
+        "startSeconds": null,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": false,
+        "availability": "paid",
+        "priority": null
+      }
+    ]
+  },
+    {
+    "id": "perf-000932",
+    "date": "2026/12/24",
+    "title": "シルエット",
+    "titleYomi": "シルエット",
+    "artist": "KANA-BOON",
+    "artistYomi": "KANA-BOON",
+    "type": [
+      "歌ってみた",
+      "配信",
+      "niconico"
+    ],
+    "sing": [
+      "3人以上",
+      "コラボ"
+    ],
+    "collabo": [
+      "弦月藤士郎",
+      "榊ネス",
+      "山田龍一郎"
+    ],
+    "sourceTitle": "にじさんじの「おかしなじかん」#4【出演：夢追翔/弦月藤士郎/榊ネス/山田龍一郎】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "有料",
+    "sources": [
+      {
+        "platform": "niconico",
+        "url": "https://live.nicovideo.jp/watch/lv351925463",
+        "startSeconds": null,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": false,
+        "availability": "paid",
+        "priority": null
+      }
+    ]
+  },
+    {
+    "id": "perf-000933",
+    "date": "2026/12/24",
+    "title": "ソラニン",
+    "titleYomi": "ソラニン",
+    "artist": "Asian Kung-Fu Generation",
+    "artistYomi": "Asian Kung-Fu Generation",
+    "type": [
+      "歌ってみた",
+      "配信",
+      "niconico"
+    ],
+    "sing": [
+      "3人以上",
+      "コラボ"
+    ],
+    "collabo": [
+      "弦月藤士郎",
+      "榊ネス",
+      "山田龍一郎"
+    ],
+    "sourceTitle": "にじさんじの「おかしなじかん」#4【出演：夢追翔/弦月藤士郎/榊ネス/山田龍一郎】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "有料",
+    "sources": [
+      {
+        "platform": "niconico",
+        "url": "https://live.nicovideo.jp/watch/lv351925463",
+        "startSeconds": null,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": false,
+        "availability": "paid",
+        "priority": null
+      }
+    ]
+  },
+    {
+    "id": "perf-000934",
+    "date": "2026/12/24",
+    "title": "カルマ",
+    "titleYomi": "カルマ",
+    "artist": "BUMP OF CHICKEN",
+    "artistYomi": "BUMP OF CHICKEN",
+    "type": [
+      "歌ってみた",
+      "配信",
+      "niconico"
+    ],
+    "sing": [
+      "3人以上",
+      "コラボ"
+    ],
+    "collabo": [
+      "弦月藤士郎",
+      "榊ネス",
+      "山田龍一郎"
+    ],
+    "sourceTitle": "にじさんじの「おかしなじかん」#4【出演：夢追翔/弦月藤士郎/榊ネス/山田龍一郎】",
+    "kasi": "",
+    "link": "",
+    "keyword": [],
+    "memo": "",
+    "recordStatus": "有料",
+    "sources": [
+      {
+        "platform": "niconico",
+        "url": "https://live.nicovideo.jp/watch/lv351925463",
+        "startSeconds": null,
+        "endSeconds": null,
+        "quickPlay": true,
+        "embed": false,
+        "availability": "paid",
+        "priority": null
+      }
+    ]
   }
 ];
